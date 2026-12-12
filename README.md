@@ -8,7 +8,5 @@ Section: BSAI FALL 2026
 This repository contains my practice work for the AICT lab on
 version control with Git and GitHub.
 
-my name is iqra hameed 
-
-
+my name is iqra hameed (section A)
 
